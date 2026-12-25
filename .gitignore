@@ -1,0 +1,17 @@
+# Build outputs
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.log
+
+# Runtime data files (may contain personal information)
+Ticket.txt
+passenger.txt
+Aircraft.txt
+truck.txt
+stewardess.txt
+Pilot.txt
+new.txt
