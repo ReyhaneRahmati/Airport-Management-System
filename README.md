@@ -39,8 +39,8 @@ The preview starts with the aircraft animation, then moves to the main menu and 
 |---|---|
 | 🎟️ **Ticket management** | Add, view, edit, and delete ticket records |
 | 🧍 **Passenger management** | Add, view, edit, and delete passenger records |
-| 👨‍✈️ **Pilot management** | Add, view, edit, and delete pilot records |
-| 👩‍✈️ **Stewardess management** | Add, view, edit, and delete stewardess records |
+| 👩‍✈️👨‍✈️ **Pilot management** | Add, view, edit, and delete pilot records |
+| 👩‍✈️👨‍✈️ **Stewardess management** | Add, view, edit, and delete stewardess records |
 | 🛩️ **Aircraft management** | Add, view, edit, and delete aircraft records |
 | 🚚 **Delivery truck management** | Add, view, edit, and delete truck records |
 | 🗺️ **Flight information** | View flight-related information collected from the local ticket, passenger, aircraft, truck, stewardess, and pilot files |
