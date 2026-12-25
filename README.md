@@ -27,7 +27,7 @@ The preview starts with the aircraft animation, then moves to the main menu and 
 
 <div align="center">
 
-![Airport Management System — animated demo](assets/demo.gif)
+![Airport Management System — animated demo](demo.gif)
 
 <sub>🛫 Aircraft intro · Main menu · Ticket entry · Ticket details</sub>
 
