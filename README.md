@@ -71,7 +71,7 @@ Before building and running the project, make sure you have:
 
 ## 🚀 Installation and running
 
-### 1. Get the project
+### 1. Get the **project**
 
 Download the repository as a ZIP and extract it, or clone it with Git:
 
@@ -112,14 +112,14 @@ Double-click `build.bat`, or run it from the project directory:
 .\build.bat
 ```
 
-The script looks for `g++`, compiles `src\airport-project.cpp`, and creates `AirportManagement.exe` in the project folder.
+The script looks for `g++`, compiles `airport-project.cpp`, and creates `AirportManagement.exe` in the project folder.
 
 **Option C — Compile manually**
 
 Run this command from the project root:
 
 ```powershell
-g++ -std=c++11 -Wall -Wextra -o AirportManagement.exe src\airport-project.cpp
+g++ -std=c++11 -Wall -Wextra -o AirportManagement.exe airport-project.cpp
 ```
 
 ### 4. Run the application
