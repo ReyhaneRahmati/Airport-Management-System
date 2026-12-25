@@ -2,7 +2,9 @@
 
 # ✈️ Airport Management System
 
-**A console-based airport administration project built with C++ and Windows Console APIs.**
+
+**A university project developed in C++ to practice Object-Oriented Programming (OOP), implemented as a console-based airport administration system using Windows Console APIs.
+**
 
 [![C++](https://img.shields.io/badge/C%2B%2B-C%2B%2B11-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
