@@ -18,7 +18,7 @@ if not defined CXX (
 )
 
 echo Building Airport Management System...
-"%CXX%" -std=c++11 -Wall -Wextra -o AirportManagement.exe src\airport-project.cpp
+"%CXX%" -std=c++11 -Wall -Wextra -o AirportManagement.exe airport-project.cpp
 if errorlevel 1 (
     echo.
     echo Build failed. Review the compiler errors above.
